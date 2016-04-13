@@ -1,1 +1,0 @@
-# What research questions would you like to explore or propose?
