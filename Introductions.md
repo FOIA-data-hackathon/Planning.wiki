@@ -2,6 +2,10 @@ You can edit this page to add your info! (If you don't already have one, you'll 
 
 | Name |  Affiliation(s)  | Twitter & GH Handles | Languages  | What do you want to work on?  |
 |---|---|---|---|---|
-| Amanda Hickman  | Senior Fellow BuzzFeed Open Lab  | @amandabee / @amandabee  |  R, Python, still mastering NLTK |   |
-| Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine / @jsvine  |  Python, Ruby, JavaScript, SQL |   |
+| Amanda Hickman  | Senior Fellow BuzzFeed Open Lab  | @amandabee |  R, Python, still mastering NLTK |   |
+| Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL |   |
+| Nabiha Syed | Asst. General Council, BuzzFeed | @nabihasyed  | First Amendment law, Freedom of Information  |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
 |   |   |   |   |   |
