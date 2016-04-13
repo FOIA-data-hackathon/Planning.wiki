@@ -4,4 +4,4 @@ Welcome to the main wiki page for the FOIA Data Hackathon hosted by BuzzFeed on 
 
 * [Schedule](Schedule)
 * [Introductions](Introductions)
-* [Research Questions / Proposals](Research Questions)
+* [Research Questions and Proposals](Research Questions and Proposals)
