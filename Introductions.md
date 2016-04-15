@@ -1,4 +1,6 @@
-You can edit this page to add your info! (If you don't already have one, you'll need to [sign up for a GitHub account](https://github.com/join).)
+If will join us on April 23, please edit this page to add your info! (If you don't already have one, you'll need to [sign up for a GitHub account](https://github.com/join).) 
+
+Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) so if you haven't [RSVPd](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) already, we're super sorry that there isn't more space!
 
 | Name |  Affiliation(s)  | Twitter & GH Handles | Languages  | What do you want to work on?  |
 |---|---|---|---|---|
