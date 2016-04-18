@@ -13,7 +13,6 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 |   |   |   |   |   |
 |   |   |   |   |   |
 |   |   |   |   |   |
-| _Name_ |  _Affiliation(s)_  | _Handles_ | _Languages_  | _What do you want to work on?_  |
 
 ## Not even sure how to start? 
 
