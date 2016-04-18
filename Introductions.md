@@ -8,6 +8,6 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL |   |
 | Nabiha Syed | Asst. General Council, BuzzFeed | @nabihasyed  | First Amendment law, Freedom of Information  |   |
 | Westley Hennigh-Palermo | Fellow at BuzzFeed Open Lab | @WestleyArgentum | Julia, Python, Javascript, C/C++, Others | I'm interested in identifying collections of documents that should have been declassified but weren't, and figuring out how best to FOIA them |
-|   |   |   |   |   |
+| Margarita Torres | freelance researcher | @magiccia | html, css, a little bit python, spanish, Mexican FOIA |  |
 |   |   |   |   |   |
 |   |   |   |   |   |
