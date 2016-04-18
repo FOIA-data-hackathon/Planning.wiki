@@ -2,12 +2,30 @@ If will join us on April 23, please edit this page to add your info! (If you don
 
 Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) so if you haven't [RSVPd](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) already, we're super sorry that there isn't more space!
 
-| Name |  Affiliation(s)  | Twitter & GH Handles | Languages  | What do you want to work on?  |
-|---|---|---|---|---|
-| Amanda Hickman  | Senior Fellow BuzzFeed Open Lab  | @amandabee |  R, Python, still mastering NLTK | I'm really interested in looking for some big picture trends like agency responsiveness and who makes you jump through more hoops to get the Information you requested.  |
+| Name |  Affiliation(s)  | Handles | Languages  | <nobr>What do you want to work on?       </nobr>  |
+|------|------------------|---------|------------|---------------------------------------------------|
+| Amanda Hickman  | Senior Fellow, BuzzFeed Open Lab  | @amandabee |  R, Python, still mastering NLTK | I'm interested in looking for some big picture trends like agency responsiveness and who makes you jump through more hoops to get the Information you requested.  |
 | Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL |   |
 | Nabiha Syed | Asst. General Council, BuzzFeed | @nabihasyed  | First Amendment law, Freedom of Information  |   |
 | Westley Hennigh-Palermo | Fellow at BuzzFeed Open Lab | @WestleyArgentum | Julia, Python, Javascript, C/C++, Others | I'm interested in identifying collections of documents that should have been declassified but weren't, and figuring out how best to FOIA them |
 | Margarita Torres | freelance researcher | @magiccia | html, css, a little bit python, spanish, Mexican FOIA |  |
 |   |   |   |   |   |
 |   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+| _Name_ |  _Affiliation(s)_  | _Handles_ | _Languages_  | _What do you want to work on?_  |
+
+## Not even sure how to start? 
+
+Start by creating a Github Account at <https://github.com/join>. Log in.
+
+Look for the [edit button](https://github.com/FOIA-data-hackathon/Planning/wiki/Introductions/_edit) on this page. 
+
+We're using [GitHub flavored Markdown](https://help.github.com/articles/basic-writing-and-formatting-syntax/) on this page. Look for a line full of pipes, like `|   |   |   |   |   |`  and add your information. If you mange to break the page, just [let me know](https://github.com/FOIA-data-hackathon/Planning/issues). 
+
+If you've never used version control software before, or at least haven't used Git, here are a few guides to help you get started:
+
+ + <https://try.github.io/>
+ + <https://digitalfellows.commons.gc.cuny.edu/2015/03/10/intro-to-github-part-i/>
+ + <https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/>
+
