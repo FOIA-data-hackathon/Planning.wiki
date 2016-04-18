@@ -2,7 +2,7 @@ If will join us on April 23, please edit this page to add your info! (If you don
 
 Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) so if you haven't [RSVPd](https://www.eventbrite.com/e/foia-data-hackathon-tickets-24027231095) already, we're super sorry that there isn't more space!
 
-| Name |  Affiliation(s)  | Handles | Languages  | <nobr>What do you want to work on?       </nobr>  |
+| Name |  Affiliation(s)  | Handles | Languages  | <nobr>What do you want to work on?</nobr>  |
 |------|------------------|---------|------------|---------------------------------------------------|
 | Amanda Hickman  | Senior Fellow, BuzzFeed Open Lab  | @amandabee |  R, Python, still mastering NLTK | I'm interested in looking for some big picture trends like agency responsiveness and who makes you jump through more hoops to get the Information you requested.  |
 | Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL |   |
