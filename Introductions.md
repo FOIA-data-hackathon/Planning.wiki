@@ -5,7 +5,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Name |  Affiliation(s)  | Handles | Languages  | <nobr>What do you want to work on?</nobr>  |
 |------|------------------|---------|------------|---------------------------------------------------|
 | Amanda Hickman  | Senior Fellow, BuzzFeed Open Lab  | @amandabee |  R, Python, still mastering NLTK | I'm interested in looking for some big picture trends like agency responsiveness and who makes you jump through more hoops to get the Information you requested.  |
-| Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL |   |
+| Jeremy Singer-Vine  | Data Editor, BuzzFeed News  | @jsvine  |  Python, Ruby, JavaScript, SQL | I'm curious about the FOIA exemptions that various agency cite in rejection letters, and whether certain phrases are associated with more/less success (though defining "success" may be tricky).  |
 | Nabiha Syed | Asst. General Council, BuzzFeed | @nabihasyed  | First Amendment law, Freedom of Information  |   |
 | Westley Hennigh-Palermo | Fellow at BuzzFeed Open Lab | @WestleyArgentum | Julia, Python, Javascript, C/C++, Others | I'm interested in identifying collections of documents that should have been declassified but weren't, and figuring out how best to FOIA them |
 | Margarita Torres | freelance researcher | @magiccia | html, css, a little bit python, spanish, Mexican FOIA |  |
