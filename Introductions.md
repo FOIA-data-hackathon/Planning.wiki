@@ -9,6 +9,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Nabiha Syed | Asst. General Council, BuzzFeed | @nabihasyed  | First Amendment law, Freedom of Information  |   |
 | Westley Hennigh-Palermo | Fellow at BuzzFeed Open Lab | @WestleyArgentum | Julia, Python, Javascript, C/C++, Others | I'm interested in identifying collections of documents that should have been declassified but weren't, and figuring out how best to FOIA them |
 | Margarita Torres | freelance researcher | @magiccia | html, css, a little bit python, spanish, Mexican FOIA |  |
+| Michael Morisy | Founder, @MuckRock | @morisy | html, a little python |  developing practical tactics for helping requesters be more effective |
 | Kai Teoh  | News App Dev  | @jkteoh  | LAMP + MEAN, dabbled in others  |   |
 | Max Galka | FOIA Mapper / Metrocosm  | @galka_max / @foiamapper  | Python, Javascript, SQL | Bringing along some data and ideas from FOIA Mapper, would love to work on some collaborative uses. |
 | Dylan Portelance | Developer at Fathom Information Design in Boston, MA | @portelance | Python, JavaScript, HTML/CSS |   |
