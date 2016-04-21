@@ -14,6 +14,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Max Galka | FOIA Mapper / Metrocosm  | @galka_max / @foiamapper  | Python, Javascript, SQL | Bringing along some data and ideas from FOIA Mapper, would love to work on some collaborative uses. |
 | Dylan Portelance | Developer at Fathom Information Design in Boston, MA | @portelance | Python, JavaScript, HTML/CSS |   |
 | Dominic Mauro |  Reinvent Albany, NYC Transparency Working Group  | @mynameisdom | HTML, CSS, Law  | Helping others navigate the regime around FOIA  |
+| Shane Shifflett |  Huffington Post / FOIAMachine  | @shaneshifflett | python/ruby/javascript/research/public records  | ideas to improve FOIAMachine  |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
