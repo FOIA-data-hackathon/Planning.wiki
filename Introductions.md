@@ -16,7 +16,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Dominic Mauro |  Reinvent Albany, NYC Transparency Working Group  | @mynameisdom | HTML, CSS, Law  | Helping others navigate the regime around FOIA  |
 | Shane Shifflett |  Huffington Post / FOIAMachine  | @shaneshifflett | python/ruby/javascript/research/public records  | ideas to improve FOIAMachine  |
 | Peter Hess  | Science Journalism grad student at NYU/Freelance science journalist  | @PeterNHess  | Only slightly familiar with HTML, SQL, and Python  | Getting my feet wet with with writing FOIA requests that are more likely to get results  |
-| Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python | |
+| Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python, Stata | |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
