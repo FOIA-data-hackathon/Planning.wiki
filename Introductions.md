@@ -18,7 +18,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Peter Hess  | Science Journalism grad student at NYU/Freelance science journalist  | @PeterNHess  | Only slightly familiar with HTML, SQL, and Python  | Getting my feet wet with with writing FOIA requests that are more likely to get results  |
 | Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python, Stata | |
 | Allan Lasser | @MuckRock Developer | @allanlasser | Python, JS, HTML, CSS | |
-| Matt Clark  | Newsday Investigative Reporter  | @MattTheJourno  | SQL, Python, Django, JS, HTML  | If the data permits, examining which federal agencies and offices are the least-scrutinized through FOIL requests  |
+| Matt Clark  | Newsday Investigative Reporter  | @MattTheJourno  | SQL, Python, Django, JS, HTML  | If the data permits, examining which federal agencies and offices are the least-scrutinized relative to the size of their budgets or the number of programs they oversee |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
