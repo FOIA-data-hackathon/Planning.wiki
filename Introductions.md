@@ -17,6 +17,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Shane Shifflett |  Huffington Post / FOIAMachine  | @shaneshifflett | python / ruby / javascript / research / public records  | ideas to improve FOIAMachine  |
 | Peter Hess  | Science Journalism grad student at NYU/Freelance science journalist  | @PeterNHess  | Only slightly familiar with HTML, SQL, and Python  | Getting my feet wet with with writing FOIA requests that are more likely to get results  |
 | Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python, Stata | |
+| Allan Lasser | @MuckRock Developer | @allanlasser | Python, JS, HTML, CSS | |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
