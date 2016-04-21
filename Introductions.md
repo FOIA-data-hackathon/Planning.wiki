@@ -13,6 +13,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Kai Teoh  | News App Dev  | @jkteoh  | LAMP + MEAN, dabbled in others  |   |
 | Max Galka | FOIA Mapper / Metrocosm  | @galka_max / @foiamapper  | Python, Javascript, SQL | Bringing along some data and ideas from FOIA Mapper, would love to work on some collaborative uses. |
 | Dylan Portelance | Developer at Fathom Information Design in Boston, MA | @portelance | Python, JavaScript, HTML/CSS |   |
+| Dominic Mauro |  Reinvent Albany, NYC Transparency Working Group  | @mynameisdom | HTML, CSS, Law  | Helping others navigate the regime around FOIA  |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
@@ -28,4 +29,3 @@ If you've never used version control software before, or at least haven't used G
  + <https://try.github.io/>
  + <https://digitalfellows.commons.gc.cuny.edu/2015/03/10/intro-to-github-part-i/>
  + <https://18f.gsa.gov/2015/03/03/how-to-use-github-and-the-terminal-a-guide/>
-
