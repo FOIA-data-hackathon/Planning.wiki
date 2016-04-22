@@ -20,8 +20,8 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Allan Lasser | @MuckRock Developer | @allanlasser | Python, JS, HTML, CSS | |
 | Matt Clark  | Newsday Investigative Reporter  | @MattTheJourno  | SQL, Python, Django, JS, HTML  | If the data permits, examining which federal departments/offices are the least-scrutinized relative to the size of their budgets or the number of programs they oversee. |
 | Michael Gardiner | IBT Media Reporter | @MikeARGS | Python, Ruby, JS, HTML/CSS, SQL |  |
-|   |   |   |   |   |
-
+| Molly Kraus | Front-End Web Developer  | @mollyjkraus  | JS, HTML/CSS  |   |
+| Michael Kenney | Visual & UX Designer | @mleekenney | HTML/CSS |  |
 ## Not even sure how to start? 
 
 Start by creating a Github Account at <https://github.com/join>. Log in.
