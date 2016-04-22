@@ -22,6 +22,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Michael Gardiner | IBT Media Reporter | @MikeARGS | Python, Ruby, JS, HTML/CSS, SQL |  |
 | Molly Kraus | Front-End Web Developer  | @mollyjkraus  | JS, HTML/CSS  |   |
 | Michael Kenney | Visual & UX Designer | @mleekenney | HTML/CSS |  |
+| Hilary Fung | Designer, Huffington Post Data | @hil_fung | HTML/CSS/JS |  |
 | Andrew Tran | Data Editor, TrendCT.org | @abtran | R, JS, HTML/CSS |  |
 ## Not even sure how to start? 
 
