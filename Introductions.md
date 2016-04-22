@@ -24,6 +24,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Michael Kenney | Visual & UX Designer | @mleekenney | HTML/CSS |  |
 | Hilary Fung | Designer, Huffington Post Data | @hil_fung | HTML/CSS/JS |  |
 | Andrew Tran | Data Editor, TrendCT.org | @abtran | R, JS, HTML/CSS |  |
+| Peter Ching, Esq. | Data Scientist | @pc3sq | Python, SQL, Ruby, JS, HTML, CSS, NLP, Machine Learning | |
 ## Not even sure how to start? 
 
 Start by creating a Github Account at <https://github.com/join>. Log in.
