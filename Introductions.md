@@ -15,11 +15,11 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Dylan Portelance | Developer at Fathom Information Design in Boston, MA | @portelance | Python, JavaScript, HTML/CSS |   |
 | Dominic Mauro |  Reinvent Albany, NYC Transparency Working Group  | @mynameisdom | HTML, CSS, Law  | Helping others navigate the regime around FOIA  |
 | Shane Shifflett |  Huffington Post / FOIAMachine  | @shaneshifflett | python / ruby / javascript / research / public records  | ideas to improve FOIAMachine  |
-| Peter Hess  | Science Journalism grad student at NYU/Freelance science journalist  | @PeterNHess  | Only slightly familiar with HTML, SQL, and Python  | Getting my feet wet with with writing FOIA requests that are more likely to get results  |
+| Peter Hess  | Science Journalism grad student at NYU/Freelance science journalist  | @PeterNHess  | Only slightly familiar with HTML, SQL, and Python  | Getting my feet wet with writing FOIA requests that are more likely to get results  |
 | Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python, Stata | |
 | Allan Lasser | @MuckRock Developer | @allanlasser | Python, JS, HTML, CSS | |
 | Matt Clark  | Newsday Investigative Reporter  | @MattTheJourno  | SQL, Python, Django, JS, HTML  | If the data permits, examining which federal departments/offices are the least-scrutinized relative to the size of their budgets or the number of programs they oversee. |
-| Michael Gardiner | Reporter IBT Media | @MikeARGS | Python, Ruby, JS, HTML/CSS, SQL |  |
+| Michael Gardiner | IBT Media Reporter | @MikeARGS | Python, Ruby, JS, HTML/CSS, SQL |  |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
