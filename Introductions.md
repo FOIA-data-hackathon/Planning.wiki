@@ -19,6 +19,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Kelsey Kennedy | Science journalism grad student at NYU | @kelseyrkennedy | Dabblings in HTML/CSS, Javascript, SQL, Python, Stata | |
 | Allan Lasser | @MuckRock Developer | @allanlasser | Python, JS, HTML, CSS | |
 | Matt Clark  | Newsday Investigative Reporter  | @MattTheJourno  | SQL, Python, Django, JS, HTML  | If the data permits, examining which federal departments/offices are the least-scrutinized relative to the size of their budgets or the number of programs they oversee. |
+| Michael Gardiner | Reporter IBT Media | @MikeARGS | Python, Ruby, JS, HTML/CSS, SQL |  |
 |   |   |   |   |   |
 
 ## Not even sure how to start? 
