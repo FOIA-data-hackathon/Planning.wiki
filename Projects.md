@@ -20,3 +20,5 @@ Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
 # Possible to identify exemptions cited in FOIA responses?
 
 ... and any interesting trends there? — @jsvine and anyone else interested.
+
+- [FOIA.gov](http://www.foia.gov/data.html) contains some top-level data on exemptions cited, but only in aggregate.
