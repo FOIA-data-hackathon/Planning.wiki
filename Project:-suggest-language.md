@@ -14,6 +14,7 @@ When you add the description of your request,
 
 > All information or records in your agency's custody or control referring to Malik Jalal, a Pakistani man who is one of the leaders of the North Waziristan Peace Committee (NWPC).
   
+**or**
 
 > Manuals, database schemas, and other supporting documents that explain the structure and use of The Statewide Integrated Traffic Records System.
 
