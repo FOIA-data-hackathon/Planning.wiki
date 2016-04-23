@@ -13,3 +13,8 @@ Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherine
 Max from FOIA Mapper...(sorry, I was multitasking) 
 
 Dylan et al did a great analysis, by category, of agencies and how many requests they field (and how many they just ignore). 
+
+Academic requests? Tell me more!
+
+Michael Morisy started working on a bot. 
+
