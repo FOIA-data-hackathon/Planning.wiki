@@ -12,3 +12,7 @@ I want to FOIA {dept} about {topic} -- and it will point you to a public facing 
 # NYS
 Atty Fees? Public Database for State FOIL Info ... still thinking. 
 Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherinefink)
+
+# How do academic researchers use FOIA?
+Do people really FOIA emails? Has there been a measurable uptick in that?
+Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
