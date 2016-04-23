@@ -1,0 +1,14 @@
+# Budgets vs. Request Processes
+
+Molly Kraus (@mollyjkraus) and Michael Kenney (@mleekenney)
+
+# Department Scorecard 
+
+Clint Adams (@clinteroni), Andrew Tran (@abtran), Kai Teoh (@jkteoh), Hanna Wallach (@hannawallach)
+
+Possibly accessible as a Slackbot?
+I want to FOIA {dept} about {topic} -- and it will point you to a public facing record on MuckRock. 
+
+# NYS
+Atty Fees? Public Database for State FOIL Info ... still thinking. 
+Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherinefink)
