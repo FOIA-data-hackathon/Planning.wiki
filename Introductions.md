@@ -29,7 +29,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Hanna Wallach | Senior Researcher, MSR NYC; CS Prof, UMass Amherst | @hannawallach | Python, Java | |
 | Poroma Pant | Medill(Northwestern Uni) Grad Student: Media Innovation Specialization | @poroma9215 | Slightly familiar with HYML, CSS, jQuery & Javascript | Would love to collaborate on projects/brainstorm ideas to develope tools to help student journalists figure out data mapping ||
 | Ashesha Mehrotra | Graduate Student at Northwestern University, Media Innovation and Entrepreneurship | Ashesha20| Intermediate knowledge of HTML and CSS. Basic JavaScript and jQuery| Interested in making data procurement for journalists easier as well as developing/identifying tools to make sense of the data in hand; eager to learn more about and collaborate on existing/new ideas to accomplish the same ||
-## Not even sure how to start? 
+| Kate Fink | Journalism professor at Pace University | @katherinefink | HTML, tried to learn some JavaScript and Python  | I'm interested in tools that encourage collaboration among requesters and in making the state/local FOI process easier |## Not even sure how to start? 
 
 Start by creating a Github Account at <https://github.com/join>. Log in.
 
