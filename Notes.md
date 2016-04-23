@@ -1,0 +1,9 @@
+[Hannah Wallach](http://dirichlet.net/) walked us through topic modelling tools, which identify words that are likely to be specific to your the topic of your document. She applied topic modelling to 500 of MuckRock's document request descriptions. She calculated the duration of requests, and her next step is to run a duration analysis to see if there are patterns in how long different topics take. 
+
+Rich Jones of [ODB fame](https://www.muckrock.com/foi/united-states-of-america-10/russell-tyrone-jones-ol-dirty-bastard-963/) walked us through his [Caravel](https://github.com/FOIA-data-hackathon/MuckRock-Caravel) visualization of agencies, by how quickly they get back to requesters. 
+
+Andrew Tran, Kai Teoh, Hilary Fung designed a [Scorecard](http://foia-data-hackathon.github.io/foia-scores/) system to illustrate agency responsiveness. 
+
+[Jeremy Singer Vine](http://www.buzzfeed.com/jsvine) scoured the MuckRock corpus for trends by file type. 
+
+Molly Kraus and Michael Kenney assembled some beautiful and [amazing observations](http://amazingobservations.com/)
