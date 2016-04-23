@@ -6,4 +6,9 @@ Andrew Tran, Kai Teoh, Hilary Fung designed a [Scorecard](http://foia-data-hacka
 
 [Jeremy Singer Vine](http://www.buzzfeed.com/jsvine) scoured the MuckRock corpus for trends by file type. 
 
-Molly Kraus and Michael Kenney assembled some beautiful and [amazing observations](http://amazingobservations.com/)
+Molly Kraus and Michael Kenney assembled some beautiful and [amazing observations](http://amazingobservations.com/). NOTE: I'd love to  
+
+Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherinefink) wanted to know whether states where the law requires the state to reimburse applicants for attorney fees are better about responding to FOIA requests. In 21 States, filing an FOIA lawsuit and winning in court entitles you to mandatory attorney's fee reimbursement. Fee reimbursements are deducted from the non-compliant agency's budget. We hypothesize that government agencies at the state level will be more responsive to FOIA requests when there is the threat of a large non-compliance fee. Next steps: check that hypothesis: are agencies more likely to brush you off if there are fewer financial consequences?
+
+Max from FOIA Mapper...(sorry, I was multitasking) 
+
