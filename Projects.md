@@ -16,3 +16,7 @@ Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherine
 # How do academic researchers use FOIA?
 Do people really FOIA emails? Has there been a measurable uptick in that?
 Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
+
+# Possible to identify exemptions cited in FOIA responses?
+
+... and any interesting trends there? — @jsvine and anyone else interested.
