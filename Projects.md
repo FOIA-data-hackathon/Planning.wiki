@@ -10,8 +10,10 @@ Possibly accessible as a Slackbot?
 I want to FOIA {dept} about {topic} -- and it will point you to a public facing record on MuckRock. 
 
 # NYS
-Atty Fees? Public Database for State FOIL Info ... still thinking. 
+# Does Mandatory Attorney Fee Reimbursement make FOIA requests more effective?
 Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherinefink)
+
+In 21 States, filing an FOIA lawsuit and winning in court entitles you to mandatory attorney's fee reimbursement. Fee reimbursements are deducted from the non-compliant agency's budget. We hypothesize that government agencies at the state level will be more responsive to FOIA requests when there is the threat of a large non-compliance fee.
 
 # How do academic researchers use FOIA?
 Do people really FOIA emails? Has there been a measurable uptick in that?
@@ -23,3 +25,4 @@ Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
 
 - What are the popular file formats?
 - Are some agencies better at providing native data formats?
+
