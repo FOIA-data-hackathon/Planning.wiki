@@ -28,3 +28,5 @@ Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
 
 # Compare and contrast between FBI requests V/S other popular areas of interest since 2010 
 Ashesha Mehrotra (@ashesha20), Poroma Pant (@poroma9215, Dylan Portelance (@portelance) 
+
+- How does the general news coverage match with requests filled under the most popular areas?
