@@ -27,7 +27,7 @@ Unfortunately, the [hackathon is full](https://www.eventbrite.com/e/foia-data-ha
 | Peter Ching, Esq. | Data Scientist | @pc3sq | Python, SQL, Ruby, JS, HTML, CSS, NLP, Machine Learning | |
 | Casey Michel |Freelance Investigative Journalist | @cjcmichel | Only slightly familiar with HTML, SQL, and Python | Working around FOIA roadblocks |
 | Hanna Wallach | Senior Researcher, MSR NYC; CS Prof, UMass Amherst | @hannawallach | Python, Java | |
-| Poroma Pant | Medill(Northwestern Uni) Grad Student: Media Innovation Specialization | @poroma9215 | Slightly familiar with HYML, CSS, JQery & Javascript || Would love to collaborate on projects/brainstorm ideas to develope tools to help student journalists figure out data mapping ||
+| Poroma Pant | Medill(Northwestern Uni) Grad Student: Media Innovation Specialization | @poroma9215 | Slightly familiar with HYML, CSS, JQery & Javascript | Would love to collaborate on projects/brainstorm ideas to develope tools to help student journalists figure out data mapping ||
 | Ashesha Mehrotra | Graduate Student at Northwestern University, Media Innovation and Entrepreneurship | Ashesha20| Intermediate knowledge of HTML and CSS. Basic JavaScript and JQuery| Interested in making data procurement for journalists easier as well as developing/identifying tools to make sense of the data in hand; eager to learn more about and collaborate on existing/new ideas to accomplish the same ||
 ## Not even sure how to start? 
 
