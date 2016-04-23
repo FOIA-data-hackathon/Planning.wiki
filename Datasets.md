@@ -6,4 +6,6 @@ Attendees are welcome to analyze any dataset they wish, but we also have a few s
 
 * __FOIA.gov__'s [customized reports and bulk data](http://www.foia.gov/data.html) on federal agencies' own internal statistics.
 
+* __FOIA Mapper__'s [newly released bulk data](https://foiamapper.com/foia-downloads/) covers data extracted from federal agencies' FOIA logs.
+
 Both MuckRock and FOIA Machine also offer APIs.
