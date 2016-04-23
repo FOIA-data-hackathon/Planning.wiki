@@ -17,8 +17,9 @@ Dominic Mauro (@mynameisdom), Geoffrey Yip (@geoffreyyip), Kate Fink (@katherine
 Do people really FOIA emails? Has there been a measurable uptick in that?
 Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
 
-# Possible to identify exemptions cited in FOIA responses?
+# What sorts of files do agencies provide?
 
-... and any interesting trends there? — @jsvine and anyone else interested.
+@jsvine and anyone else interested. Some questions:
 
-- [FOIA.gov](http://www.foia.gov/data.html) contains some top-level data on exemptions cited, but only in aggregate.
+- What are the popular file formats?
+- Are some agencies better at providing native data formats?
