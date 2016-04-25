@@ -4,7 +4,7 @@ Rich Jones of [ODB fame](https://www.muckrock.com/foi/united-states-of-america-1
 
 Andrew Tran, Kai Teoh, Hilary Fung designed a [Scorecard](http://foia-data-hackathon.github.io/foia-scores/) system to illustrate agency responsiveness. 
 
-[Jeremy Singer Vine](http://www.buzzfeed.com/jsvine) scoured the MuckRock corpus for trends by file type. 
+[Jeremy Singer Vine](http://www.jsvine.com/) scoured the MuckRock corpus for [trends by file type](https://github.com/FOIA-data-hackathon/muckrock-file-formats). 
 
 Molly Kraus and Michael Kenney assembled some beautiful and [amazing observations](http://amazingobservations.com/). NOTE: I'd love to see the code you used to pull out these numbers, too, even if it is a chunk of `.bash-history`!
 
