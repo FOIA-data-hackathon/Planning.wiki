@@ -32,3 +32,12 @@ Kelsey Kennedy (@kelseyrkennedy), Peter Hess (@PeterNHess)
 Ashesha Mehrotra (@ashesha20), Poroma Pant (@poroma9215), Dylan Portelance (@portelance) 
 
 - How does the general news coverage match with requests filled under the most popular areas?
+
+## How concentrated are FOIA requests by individual requesters
+Max Galka (@galka_max)
+
+Total requests in FOPA Mapper database: 662,492
+Requests with name populated: 308,873
+Top 100 requesters: 118,642 (38% of total)
+
+- Are these results representative of federal FOIA requests as a whole?
