@@ -36,7 +36,7 @@ Ashesha Mehrotra (@ashesha20), Poroma Pant (@poroma9215), Dylan Portelance (@por
 ## How concentrated are FOIA requests by individual requesters
 Max Galka (@galka_max)
 
-Total requests in FOPA Mapper database: 662,492
+Total requests in FOIA Mapper database: 662,492
 
 Requests with name populated: 308,873
 
