@@ -37,7 +37,9 @@ Ashesha Mehrotra (@ashesha20), Poroma Pant (@poroma9215), Dylan Portelance (@por
 Max Galka (@galka_max)
 
 Total requests in FOPA Mapper database: 662,492
+
 Requests with name populated: 308,873
+
 Top 100 requesters: 118,642 (38% of total)
 
 - Are these results representative of federal FOIA requests as a whole?
